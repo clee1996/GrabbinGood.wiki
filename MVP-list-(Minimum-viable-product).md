@@ -18,7 +18,7 @@
 * Users will be able to see recent news that might impact the price of stock
 * Clicking on the stock link should redirect to stock detail pages.
 
-**5. Watchlis(2 days, 11/23/2020)t**
+**5. Watchlist(2 days, 11/23/2020)t**
 * Users will be able to follow stocks they are interested in 'Add to Lists'
 * Users will also be able to see the stocks that they own as well as stocks that they are 'watching' or 'following'
 
